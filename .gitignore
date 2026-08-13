@@ -22,7 +22,9 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
+# Only ignore Python-specific lib directories in backend/project root, not frontend lib
+backend/lib/
+backend/lib64/
 lib64/
 parts/
 sdist/
