@@ -3,6 +3,7 @@ venv/
 .venv/
 env/
 ENV/
+virtual_environment/
 marker_workspace/Include/
 marker_workspace/Lib/
 marker_workspace/Scripts/
